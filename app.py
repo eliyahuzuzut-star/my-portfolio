@@ -1,4 +1,4 @@
-# כאן תדביק את כל קוד ה-Streamlit המלא עם שתי השפות שנתתי לך בתשובה הקודמת
+# כאן תדביק את כל קוד ה-Streamlit  המלא עם שתי השפות שנתתי לך בתשובה הקודמת
 import streamlit as st
 import pandas as pd
 import plotly.express as px
